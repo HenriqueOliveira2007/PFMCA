@@ -1,4 +1,4 @@
-# 🌱 Plataforma Autônoma de Fenotipagem de Precisão para Mudas de Cana-de-Açúcar (MPB)
+# 🌱 Plataforma de Fenotipagem para Mudas de Cana-de-Açúcar (PFMCA)
 
 Henrique de Oliveira & Paulo Vieira
 
@@ -6,7 +6,7 @@ Henrique de Oliveira & Paulo Vieira
 
 ## 👁️ Visão Geral
 
-A **Plataforma Autônoma de Fenotipagem em Bancada** avalia com precisão, repetibilidade e escala clones experimentais respondem ao ambiente nas fases iniciais de desenvolvimento.
+A **Plataforma Autônoma de Fenotipagem em Bancada** avalia com precisão, repetibilidade e escala como clones experimentais respondem ao ambiente nas fases iniciais de desenvolvimento.
 
 A operação ocorre com um **Rover de Solo equipado com Mastro Elevado e Braço em "L"**. Essa topologia permite que uma única unidade móvel transite pelos corredores planos da casa de vegetação e inspecione as bancadas elevadas, capturando dados fisiológicos, térmicos e morfológicos sem contato físico com as plântulas.
 
